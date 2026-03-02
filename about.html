@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Lato:wght@400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global1.css">
+  <style id="sections-styles">
+/* CSS for section section:Header */
+#section-header {
+  background: linear-gradient(180deg, rgba(255,255,255,1) 73%, rgba(255,255,255,0) 100%);
+  position: relative;
+  z-index: 10;
+}
+
+.site-header {
+  padding: 30px 20px;
+}
+
+.main-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px; /* Adjusted for responsiveness, Figma had 185px which is very wide */
+  flex-wrap: wrap;
+}
+
+.nav-link {
+  text-decoration: none;
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  color: #993922;
+  transition: opacity 0.3s ease;
+}
+
+.nav-link.text-gray {
+  color: #717171;
+}
+
+.nav-link:hover {
+  opacity: 0.8;
+}
+
+@media (min-width: 1024px) {
+  .main-nav {
+    gap: 100px;
+  }
+}
+
+/* CSS for section section:MainContent */
+.content-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 40px;
+  padding-bottom: 80px;
+}
+
+.intro-text {
+  text-align: center;
+  max-width: 1296px;
+  margin-bottom: 65px;
+  padding: 0 20px;
+}
+
+.sub-title {
+  font-family: 'Lato', sans-serif;
+  font-size: 18px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  color: #000000;
+}
+
+.main-title {
+  font-size: 64px;
+  color: #717171;
+  letter-spacing: 10px;
+  margin-bottom: 40px;
+  line-height: 1.2;
+}
+
+.description {
+  font-family: 'Playfair Display', serif; /* Using serif for body text based on image look */
+  font-size: 20px;
+  color: #000000;
+  max-width: 1234px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.hero-image-container {
+  width: 100%;
+  margin-bottom: 65px;
+}
+
+.hero-image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.quote-section {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 0 20px;
+}
+
+.handwritten-quote {
+  font-family: 'Caveat', cursive;
+  font-size: 64px;
+  color: #717171;
+  margin-bottom: 20px;
+}
+
+.hours-info p {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  color: #000000;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+  .main-title {
+    font-size: 42px;
+    letter-spacing: 5px;
+  }
+  
+  .handwritten-quote {
+    font-size: 42px;
+  }
+  
+  .description {
+    text-align: center;
+  }
+}
+
+/* CSS for section section:Footer */
+#section-footer {
+  background-color: #993922;
+  color: #ffffff;
+  padding: 80px 20px 40px;
+}
+
+.site-footer {
+  position: relative;
+  padding-bottom: 100px; /* Space for social icons on mobile/desktop */
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.column-header {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.column-header h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  letter-spacing: 1px;
+}
+
+.separator {
+  width: 100%;
+  height: 3px;
+  background-color: #ffffff;
+}
+
+.column-body p {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.social-icons {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.social-icon-group {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.icon:hover {
+  transform: scale(1.1);
+}
+
+@media (max-width: 1024px) {
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-column {
+    align-items: center;
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  .social-icons {
+    position: relative;
+    margin-top: 60px;
+    justify-content: center;
+    right: auto;
+  }
+}
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<section id="section-header">
+  <header class="site-header container">
+    <nav class="main-nav">
+      <a href="index.html" class="nav-link active">Home</a>
+      <a href="https://www.waitlist.me/w/tjs" class="nav-link">Make a Reservation</a>
+      <a href="https://order.toasttab.com/online/tjscafe#!/order" class="nav-link">Order Online</a>
+      <a href="about.html" class="nav-link text-gray">About Us</a>
+    </nav>
+  </header>
+</section>
+<section id="section-main" class="container">
+  <div class="content-wrapper">
+    
+    <!-- Intro Text -->
+    <div class="intro-text">
+      <h2 class="sub-title">ABOUT</h2>
+      <h1 class="main-title">TOAST & JAM</h1>
+      <div class="description">
+        <p>We just love breakfast!</p>
+        <p>Our story is a simple one, homemade meals are where we start. We toast with friends, we Jam, we smile, it all comes from the heart.</p>
+        <br>
+        <p>The coffee’s on, the food is fresh, your day will start out right. The most important meal of today, we’re certain you’ll delight.</p>
+        <br>
+        <p>Solo guests, age old friends or a private party with your fam. We invite you to the sunny side, a place called Toast & Jam.</p>
+      </div>
+    </div>
+
+    <!-- Hero Image -->
+    <div class="hero-image-container">
+      <img src="images/26dd9f25aa151e4cf08e74f1a207117990ce8473.png" alt="Toast and Jam Interior Sign" class="hero-image">
+    </div>
+
+    <!-- Quote Section -->
+    <div class="quote-section">
+      <p class="handwritten-quote">It’s what’s on the inside that counts!</p>
+      <div class="hours-info">
+        <p>Dine in 7am-3pm</p>
+        <p>Stop in and see us for breakfast or lunch!</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section id="section-footer">
+  <footer class="site-footer container">
+    <div class="footer-content">
+      
+      <!-- Address Column -->
+      <div class="footer-column">
+        <div class="column-header">
+          <h3>ADDRESS</h3>
+          <div class="separator"></div>
+        </div>
+        <div class="column-body">
+          <p>7311 Mallard LN<br>Schererville,<br>IN 46375</p>
+        </div>
+      </div>
+
+      <!-- Contact Column -->
+      <div class="footer-column">
+        <div class="column-header">
+          <h3>CONTACT</h3>
+          <div class="separator"></div>
+        </div>
+        <div class="column-body">
+          <p>Helen@TJS.CAFE<br>Tel: 219-769-0000<br>Banquets and Private Parties<br>Email: Helen@TJS.CAFE</p>
+        </div>
+      </div>
+
+      <!-- Open Daily Column -->
+      <div class="footer-column">
+        <div class="column-header">
+          <h3>CONTACT</h3> <!-- Note: Design shows CONTACT again, though content is hours -->
+          <div class="separator"></div>
+        </div>
+        <div class="column-body">
+          <p>OPEN DAILY 7am-3pm</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Social Icons -->
+    <div class="social-icons">
+      <!--merged image-->
+      <div class="social-icon-group">
+        <img src="images/03e8e5f558b625eb2e4bbe2ff845fd6a7f1b9261.png" alt="Social Icon" class="icon">
+        <img src="images/c03adba1d9d6a6c8a0a0f66c67c14df07262f88c.png" alt="Social Icon" class="icon">
+        <img src="images/abe757f71c883a84bf1dc34fbd4708779fc5094f.png" alt="Social Icon" class="icon">
+        <img src="images/5af16ae332909a77521987e44d15c55db48ef790.png" alt="Social Icon" class="icon">
+        <img src="images/31b9e66af87216d876d067a2a7be0109a6a68616.png" alt="TikTok Icon" class="icon">
+      </div>
+    </div>
+  </footer>
+</section>
+</body>
+</html>

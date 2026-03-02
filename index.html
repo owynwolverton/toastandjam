@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:Header */
+.site-header {
+  padding: 30px 0;
+  background-color: #fff;
+}
+
+.header-container {
+  display: flex;
+  justify-content: center;
+}
+
+.main-nav {
+  display: flex;
+  gap: 100px; /* Adjusted from 185px for better responsiveness */
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.nav-link {
+  text-decoration: none;
+  font-size: 20px;
+  color: #717171;
+  font-family: 'Inter', sans-serif;
+}
+
+.nav-link.accent {
+  color: #993922;
+}
+
+@media (max-width: 768px) {
+  .main-nav {
+    gap: 20px;
+    flex-direction: column;
+  }
+}
+
+/* CSS for section section:Hero */
+#section-hero {
+  padding: 60px 0 100px;
+}
+
+.hero-container {
+  display: flex;
+  justify-content: center;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  max-width: 600px;
+  width: 100%;
+}
+
+.hero-logo img {
+  width: 100%;
+  max-width: 525px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 100%;
+  align-items: center;
+}
+
+.hero-actions .btn {
+  width: 424px;
+  max-width: 100%;
+}
+
+/* CSS for section section:Story */
+#section-story {
+  padding: 80px 0;
+}
+
+.split-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 100px; /* Adjusted from 262px for better fit */
+}
+
+.image-col, .text-col {
+  flex: 1;
+  max-width: 800px;
+}
+
+.text-col {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.body-text {
+  font-family: 'Merriweather', serif; /* Fallback to serif for body as seen in image */
+  font-size: 18px;
+  color: #000000;
+  line-height: 1.6;
+}
+
+@media (max-width: 1024px) {
+  .split-section {
+    flex-direction: column;
+    gap: 40px;
+    text-align: center;
+  }
+  
+  .text-col {
+    align-items: center;
+  }
+}
+
+/* CSS for section section:Place */
+#section-place {
+  padding: 80px 0;
+}
+
+.read-more-btn {
+  margin-top: 20px;
+  width: 424px;
+  max-width: 100%;
+}
+
+@media (max-width: 1024px) {
+  .reverse-mobile {
+    flex-direction: column-reverse;
+  }
+}
+
+/* CSS for section section:Events */
+#section-events {
+  padding: 80px 0;
+}
+
+.button-group {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-top: 20px;
+  width: 100%;
+  align-items: flex-start;
+}
+
+.button-group .btn {
+  width: 424px;
+  max-width: 100%;
+}
+
+@media (max-width: 1024px) {
+  .button-group {
+    align-items: center;
+  }
+}
+
+/* CSS for section section:Footer */
+.site-footer {
+  background-color: #993922;
+  color: #ffffff;
+  padding: 80px 0;
+  position: relative;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+  position: relative;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.footer-divider {
+  width: 100%;
+  height: 3px;
+  background-color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.footer-text p {
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 5px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin-top: 40px;
+  width: 100%;
+  justify-content: flex-end;
+}
+
+.social-icons img {
+  width: 40px;
+  height: 40px;
+  transition: opacity 0.3s;
+}
+
+.social-icons img:hover {
+  opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+  }
+  
+  .social-icons {
+    justify-content: center;
+  }
+}
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<section id="section-header">
+  <header class="site-header">
+    <div class="container header-container">
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="https://www.waitlist.me/w/tjs" class="nav-link accent">Make a Reservation</a>
+        <a href="https://order.toasttab.com/online/tjscafe#!/order" class="nav-link accent">Order Online</a>
+        <a href="about.html" class="nav-link accent">About Us</a>
+      </nav>
+    </div>
+  </header>
+</section>
+<section id="section-hero">
+  <div class="container hero-container">
+    <div class="hero-content">
+      <div class="hero-logo">
+        <img src="images/b5b1849d86786d8623dee44fbcbbf1c3506a21ce.png" alt="Toast & Jam Breakfast & Lunch Cafe">
+      </div>
+      <div class="hero-actions">
+        <a href="https://order.toasttab.com/online/tjscafe" class="btn">Menu</a>
+        <a href="https://order.toasttab.com/online/tjscafe#!/order" class="btn">Order Online</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="section-story">
+  <div class="container split-section">
+    <div class="image-col">
+      <img src="images/e02170174f9f4202804e8eaaf09674eae8059cc2.png" alt="Pancakes with blueberries and cream">
+    </div>
+    <div class="text-col">
+      <h2 class="section-title">The Toast & Jam Story</h2>
+      <p class="script-text">Fresh & Tasty!</p>
+      <div class="body-text">
+        <p>Our story is a simple one, homemade meals are where we start. We toast with friends, we Jam, we smile, it all comes from the heart.</p>
+        <br>
+        <p>The coffee’s on, the food is fresh, your day will start out right. The most important meal of today, we’re certain you’ll delight.</p>
+        <br>
+        <p>Solo guests, age old friends or a private party with your fam. We invite you to the sunny side, a place called Toast & Jam.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="section-place">
+  <div class="container split-section reverse-mobile">
+    <div class="text-col">
+      <h2 class="section-title">Our Place</h2>
+      <p class="script-text">Toast & Jam</p>
+      <p class="body-text">Come - laugh, eat, and jam. It’s time to celebrate.</p>
+      <a href="about.html" class="btn read-more-btn">Read More...</a>
+    </div>
+    <div class="image-col">
+      <img src="images/c50a166a67b34bfdfd0b78f251a308b9b20b0cb4.png" alt="Interior of Toast & Jam with JAM lights">
+    </div>
+  </div>
+</section>
+<section id="section-events">
+  <div class="container split-section">
+    <div class="image-col">
+      <img src="images/02eab28b49ea560697b6b7ac899687f8814cc96d.png" alt="Pink table setting for events">
+    </div>
+    <div class="text-col">
+      <h2 class="section-title">Our Events</h2>
+      <p class="script-text">Catering & More</p>
+      <div class="button-group">
+        <a href="https://www.estateroom.events/" class="btn">Our Events</a>
+        <a href="https://www.ezcater.com/catering/pvt/toast-and-jam-3?fcv=1" class="btn">Order Catering</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="section-footer">
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-column">
+        <h3 class="footer-heading">ADDRESS</h3>
+        <div class="footer-divider"></div>
+        <div class="footer-text">
+          <p>7311 Mallard LN</p>
+          <p>Schererville,</p>
+          <p>IN 46375</p>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h3 class="footer-heading">CONTACT</h3>
+        <div class="footer-divider"></div>
+        <div class="footer-text">
+          <p>Helen@TJS.CAFE</p>
+          <p>Tel: 219-769-0000</p>
+          <p>Banquets and Private Parties</p>
+          <p>Email: Helen@TJS.CAFE</p>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h3 class="footer-heading">CONTACT</h3>
+        <div class="footer-divider"></div>
+        <div class="footer-text">
+          <p>OPEN DAILY 7am-3pm</p>
+        </div>
+      </div>
+      
+      <div class="social-icons">
+        <a href="#"><img src="images/5af16ae332909a77521987e44d15c55db48ef790.png" alt="Social Icon"></a>
+        <a href="#"><img src="images/03e8e5f558b625eb2e4bbe2ff845fd6a7f1b9261.png" alt="Social Icon"></a>
+        <a href="#"><img src="images/c03adba1d9d6a6c8a0a0f66c67c14df07262f88c.png" alt="Social Icon"></a>
+        <a href="#"><img src="images/abe757f71c883a84bf1dc34fbd4708779fc5094f.png" alt="Social Icon"></a>
+        <a href="#"><img src="images/31b9e66af87216d876d067a2a7be0109a6a68616.png" alt="Social Icon"></a>
+      </div>
+    </div>
+  </footer>
+</section>
+</body>
+</html>
